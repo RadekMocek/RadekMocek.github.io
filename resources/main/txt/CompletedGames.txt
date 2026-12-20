@@ -6,6 +6,7 @@
 2020-06-17      Tomb Raider: Legend
 2020-09-17      System Shock 2
 2020-10-03      BioShock Remastered
+2020-12-06      Orwell: Keeping an Eye On You
 
 2021-01-07      Yakuza Kiwami 2
 2021-03-10      Paper Mario: The Origami King
@@ -55,3 +56,19 @@
 2026-05-31      Resident Evil 5
 2026-06-04      BRAZILIAN DRUG DEALER 3
 2026-06-22      Like a Dragon: Ishin!
+2026-07-01      Alan Wake
+2026-07-02      Alan Wake's American Nightmare
+2026-07-06      Carmageddon
+2026-07-20      Arx Fatalis
+2026-07-24      Bayonetta
+2026-07-26      Orwell: Ignorance is Strength
+2026-08-02      F.E.A.R.
+2026-08-24      F.E.A.R.: Extraction Point
+2026-08-25      F.E.A.R.: Perseus Mandate
+2026-09-01      BioShock 2 Remastered
+2026-09-07      DUSK
+2026-09-14      AMID EVIL
+2026-09-23      POSTAL: Brain Damaged
+2026-09-28      OMORI
+2026-10-25      Wednesdays
+2026-10-31      Butcher's Creek
